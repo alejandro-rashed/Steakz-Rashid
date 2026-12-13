@@ -1,8 +1,4 @@
 
-// Steakz MIS - refreshed version
-// Install: npm install express express-session bcryptjs
-// Run: node server.js
-
 const express = require("express");
 const session = require("express-session");
 const bcrypt = require("bcryptjs");
@@ -369,3 +365,4 @@ createUsers()
     .catch(error => {
         console.error("Server startup failed:", error);
     });
+app.set("trust proxy", 1);
