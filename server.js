@@ -197,12 +197,12 @@ app.get("/dashboard", requireLogin, (req, res) => {
 
     if (user.role === "admin") {
         features = `
-            <article class="feature"><div class="feature-icon">♙</div><h3>Team Accounts</h3><p>Review registered users and their access roles.</p><button onclick="loadData('/api/admin/users')">Open Accounts</button></article>
-            <article class="feature"><div class="feature-icon">▥</div><h3>Business Overview</h3><p>Explore revenue, order volume and monthly results.</p><button onclick="loadData('/api/manager/reports')">View Analytics</button></article>
+            <article class="feature"><div class="feature-icon">♙</div><h3>User Management</h3><p>Review registered users and their access roles.</p><button onclick="loadData('/api/admin/users')">Open Accounts</button></article>
+            <article class="feature"><div class="feature-icon">▥</div><h3>Sales Reports</h3><p>Explore revenue, order volume and monthly results.</p><button onclick="loadData('/api/manager/reports')">View Analytics</button></article>
             <article class="feature"><div class="feature-icon">☷</div><h3>All Orders</h3><p>Check every order currently recorded in the system.</p><button onclick="loadData('/api/admin/orders')">View Orders</button></article>`;
     } else if (user.role === "manager") {
         features = `
-            <article class="feature"><div class="feature-icon">▥</div><h3>Business Overview</h3><p>Explore revenue, order volume and monthly results.</p><button onclick="loadData('/api/manager/reports')">View Analytics</button></article>
+            <article class="feature"><div class="feature-icon">▥</div><h3>Sales Reports</h3><p>Explore revenue, order volume and monthly results.</p><button onclick="loadData('/api/manager/reports')">View Analytics</button></article>
             <article class="feature"><div class="feature-icon">☷</div><h3>Order Control</h3><p>Review the restaurant's complete order list.</p><button onclick="loadData('/api/manager/orders')">View Orders</button></article>`;
     } else {
         features = `
